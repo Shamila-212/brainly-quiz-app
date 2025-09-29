@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brainly Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- START PAGE -->
+  <div class="page" id="start-page">
+    <div class="start-title">Brainly</div>
+    <button onclick="showForm()">Start Quiz</button>
+  </div>
+
+  <!-- FORM PAGE -->
+  <div class="page hidden" id="form-page">
+    <h2>Enter Quiz Details</h2>
+    <form id="quiz-form">
+      <label for="username">Your Name:</label>
+      <input type="text" id="username" placeholder="Enter your name" required>
+
+      <label for="stream">Select Stream:</label>
+      <select id="stream" required>
+        <option value="general">General</option>
+        <option value="math">Mathematics</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+      </select>
+
+      <label for="numQuestions">Number of Questions:</label>
+      <select id="numQuestions" required>
+        <option value="5">5</option>
+        <option value="10" selected>10</option>
+        <option value="15">15</option>
+        <option value="20">20</option>
+      </select>
+
+      <label for="difficulty">Select Difficulty:</label>
+      <select id="difficulty" required>
+        <option value="easy" selected>Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <button type="submit">Start Quiz</button>
+    </form>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

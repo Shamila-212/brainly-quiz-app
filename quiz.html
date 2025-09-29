@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brainly Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- QUIZ PAGE -->
+  <div class="page" id="quiz-page">
+    <h2 id="welcome-text">Good luck!</h2>
+    <div id="question-container">
+      <div id="question">Question text</div>
+      <div id="options"></div>
+      <div id="timer">Time left: 30s</div>
+    </div>
+  </div>
+
+  <!-- RESULT PAGE -->
+  <div class="page hidden" id="result-page">
+    <h2>Quiz Completed!</h2>
+    <div id="score-text">You scored 0 / 0</div>
+    <button onclick="restartQuiz()">Restart Quiz</button>
+  </div>
+
+  <script src="questions.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

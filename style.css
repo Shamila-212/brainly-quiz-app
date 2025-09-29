@@ -1,0 +1,173 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page {
+  width: 90%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Start Page - Brainly text */
+.start-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #ffeb3b;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Button */
+button {
+  background: #ffcc00;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 20px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffaa00;
+  transform: scale(1.05);
+}
+
+/* Form Page */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+form input,
+form select {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Quiz Page */
+#quiz-page {
+  text-align: center;
+}
+
+#question-container {
+  margin: 20px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.2);
+}
+
+#question {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  background: #fff;
+  color: #333;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.option-btn:hover {
+  background: #e0e0e0;
+}
+
+.correct {
+  background: #4caf50 !important;
+  color: #fff;
+}
+
+.wrong {
+  background: #e53935 !important;
+  color: #fff;
+}
+
+/* Timer */
+#timer {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  background: rgba(0,0,0,0.2);
+  padding: 8px 15px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* Result Page */
+#result-page h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#score-text {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #ffeb3b;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .page {
+    padding: 20px;
+  }
+  #question {
+    font-size: 18px;
+  }
+  .option-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
